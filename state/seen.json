@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "id": "/blog/release/v27.0.0-alpha.0.0.0?1793303549250",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/improved-ip-geolocation-data",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-flags-starts-7x-faster-and-no-longer-extends-function-duration",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/block-ai-crawlers-and-assistants-independently-with-managed-rules",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-plugin-is-now-available-in-antigravity",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-10-29-webhook-ip-ranges-added-to-the-meta-api",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available",
-      "seenAt": "2026-10-30T01:43:26.995Z"
-    },
-    {
       "id": "https://eslint.org/blog/2026/10/eslint-v10.14.0-released/",
       "seenAt": "2026-10-31T01:27:14.221Z"
     },
