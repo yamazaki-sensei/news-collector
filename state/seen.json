@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://eslint.org/blog/2026/10/eslint-v10.14.0-released/",
-      "seenAt": "2026-10-31T01:27:14.221Z"
-    },
-    {
-      "id": "https://vercel.com/blog/introducing-geist-serif",
-      "seenAt": "2026-10-31T01:27:14.221Z"
-    },
-    {
-      "id": "https://vercel.com/blog/simplifying-runtime-caching-on-vercel",
-      "seenAt": "2026-10-31T01:27:14.221Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/data-cache-is-moving-to-runtime-cache",
-      "seenAt": "2026-10-31T01:27:14.221Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-daemons-can-now-call-services-with-bindings",
-      "seenAt": "2026-10-31T01:27:14.221Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/add-liveness-checks-to-your-daemons",
-      "seenAt": "2026-10-31T01:27:14.221Z"
-    },
-    {
       "id": "https://astro.build/blog/whats-new-october-2026/",
       "seenAt": "2026-11-01T00:48:27.520Z"
     },
