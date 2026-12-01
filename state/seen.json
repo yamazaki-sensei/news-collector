@@ -1,10 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://astro.build/blog/whats-new-october-2026/",
-      "seenAt": "2026-11-01T00:48:27.520Z"
-    },
-    {
       "id": "https://vercel.com/changelog/projects-can-now-be-configured-with-vercel-toml",
       "seenAt": "2026-11-03T03:22:00.908Z"
     },
@@ -607,6 +603,54 @@
     {
       "id": "https://eslint.org/blog/2026/11/eslint-v10.16.0-released/",
       "seenAt": "2026-11-28T03:46:26.200Z"
+    },
+    {
+      "id": "/blog/release/v24.23.0?1796080114608",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "/blog/release/v26.14.0?1796080098588",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://astro.build/blog/whats-new-november-2026/",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "seenAt": "2026-12-01T10:28:51.679Z"
     }
   ]
 }
