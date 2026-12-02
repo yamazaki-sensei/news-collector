@@ -651,6 +651,66 @@
     {
       "id": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
       "seenAt": "2026-12-01T10:28:51.679Z"
+    },
+    {
+      "id": "/blog/vulnerability/december-2026-security-releases?1796212800000",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "/blog/native-languages-in-nextjs",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "/blog/next-16-5",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "/blog/upcoming-nextjs-security-release-december-2026",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://svelte.dev/blog/whats-new-in-svelte-december-2026",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "seenAt": "2026-12-02T17:18:06.235Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+      "seenAt": "2026-12-02T17:18:06.235Z"
     }
   ]
 }
