@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://medium.com/p/be82fd4a8c87",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://eslint.org/blog/2026/11/eslint-shell-plugin-announcement/",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-cli-can-now-set-new-projects-to-expire",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-tracing-is-now-generally-available",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-token-scanning-expands-to-more-public-sources",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available",
-      "seenAt": "2026-11-07T01:42:52.320Z"
-    },
-    {
       "id": "https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster",
       "seenAt": "2026-11-10T03:59:17.960Z"
     },
