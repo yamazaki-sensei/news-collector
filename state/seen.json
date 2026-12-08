@@ -627,6 +627,14 @@
     {
       "id": "https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
       "seenAt": "2026-12-05T03:27:20.630Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "seenAt": "2026-12-08T07:27:26.035Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "seenAt": "2026-12-08T07:27:26.035Z"
     }
   ]
 }
