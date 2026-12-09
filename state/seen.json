@@ -635,6 +635,34 @@
     {
       "id": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
       "seenAt": "2026-12-08T07:27:26.035Z"
+    },
+    {
+      "id": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "seenAt": "2026-12-09T06:31:32.985Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+      "seenAt": "2026-12-09T06:31:32.985Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+      "seenAt": "2026-12-09T06:31:32.985Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "seenAt": "2026-12-09T06:31:32.985Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "seenAt": "2026-12-09T06:31:32.985Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "seenAt": "2026-12-09T06:31:32.985Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "seenAt": "2026-12-09T06:31:32.985Z"
     }
   ]
 }
