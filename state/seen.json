@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster",
-      "seenAt": "2026-11-10T03:59:17.960Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/workflow-writes-now-use-websockets-on-vercel",
-      "seenAt": "2026-11-10T03:59:17.960Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/build-disk-space-on-vercel-increased-to-64-gb",
-      "seenAt": "2026-11-10T03:59:17.960Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-container-registry-now-supports-2-gb-compressed-image-layers",
-      "seenAt": "2026-11-10T03:59:17.960Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-09-claude-fable-5-5-in-github-copilot",
-      "seenAt": "2026-11-10T03:59:17.960Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-05-secret-scanning-detects-secrets-in-github-actions-workflow-logs",
-      "seenAt": "2026-11-10T03:59:17.960Z"
-    },
-    {
       "id": "https://vercel.com/changelog/speed-insights-and-web-analytics-now-support-custom-environments",
       "seenAt": "2026-11-11T01:44:55.383Z"
     },
@@ -663,6 +639,54 @@
     {
       "id": "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
       "seenAt": "2026-12-09T06:31:32.985Z"
+    },
+    {
+      "id": "/blog/release/v27.0.0-alpha.0.3.0?1796860018349",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "/blog/release/v26.15.0?1796806656078",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "/blog/release/v24.24.0?1796806646532",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "/blog/release/v22.24.0?1796806642493",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "/blog/vulnerability/december-2026-security-releases?1796774400000",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "seenAt": "2026-12-10T10:14:05.517Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "seenAt": "2026-12-10T10:14:05.517Z"
     }
   ]
 }
