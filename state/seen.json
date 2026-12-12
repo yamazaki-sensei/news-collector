@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "id": "/blog/release/v26.13.1?1794415520703",
-      "seenAt": "2026-11-12T02:45:12.875Z"
-    },
-    {
-      "id": "/blog/release/v24.22.3?1794415511877",
-      "seenAt": "2026-11-12T02:45:12.875Z"
-    },
-    {
-      "id": "/blog/release/v22.23.5?1794415498310",
-      "seenAt": "2026-11-12T02:45:12.875Z"
-    },
-    {
-      "id": "/blog/vulnerability/november-2026-security-releases?1794355200000",
-      "seenAt": "2026-11-12T02:45:12.875Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts",
-      "seenAt": "2026-11-12T02:45:12.875Z"
-    },
-    {
       "id": "/blog/release/v27.0.0-alpha.0.1.0?1794490570130",
       "seenAt": "2026-11-13T02:28:35.909Z"
     },
@@ -707,6 +687,26 @@
     {
       "id": "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
       "seenAt": "2026-12-11T11:26:52.722Z"
+    },
+    {
+      "id": "https://medium.com/p/ac07050176d7",
+      "seenAt": "2026-12-12T11:44:48.606Z"
+    },
+    {
+      "id": "https://eslint.org/blog/2026/12/eslint-v10.17.0-released/",
+      "seenAt": "2026-12-12T11:44:48.606Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "seenAt": "2026-12-12T11:44:48.606Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "seenAt": "2026-12-12T11:44:48.606Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "seenAt": "2026-12-12T11:44:48.606Z"
     }
   ]
 }
