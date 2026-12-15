@@ -639,6 +639,62 @@
     {
       "id": "https://eslint.org/blog/2026/12/fundraising-for-eslint-roadmap/",
       "seenAt": "2026-12-14T09:53:58.077Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+      "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "https://web.dev/blog/web-platform-11-2026?hl=en",
+      "seenAt": "2026-12-15T15:57:08.935Z"
     }
   ]
 }
