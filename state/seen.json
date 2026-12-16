@@ -695,6 +695,54 @@
     {
       "id": "https://web.dev/blog/web-platform-11-2026?hl=en",
       "seenAt": "2026-12-15T15:57:08.935Z"
+    },
+    {
+      "id": "/blog/december-2026-security-release",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "seenAt": "2026-12-16T09:43:33.747Z"
     }
   ]
 }
