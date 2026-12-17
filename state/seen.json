@@ -743,6 +743,58 @@
     {
       "id": "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
       "seenAt": "2026-12-16T09:43:33.747Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga",
+      "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "seenAt": "2026-12-17T02:06:29.006Z"
     }
   ]
 }
