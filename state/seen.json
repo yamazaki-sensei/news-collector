@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-budget-limit-increased-to-40000-budgets-per-account",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-take-github-mobile-with-you-on-iphone-duo",
-      "seenAt": "2026-11-17T04:22:00.284Z"
-    },
-    {
       "id": "/blog/release/v27.0.0-alpha.0.1.1?1794904867602",
       "seenAt": "2026-11-18T03:25:43.561Z"
     },
@@ -795,6 +759,70 @@
     {
       "id": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
       "seenAt": "2026-12-17T02:06:29.006Z"
+    },
+    {
+      "id": "/blog/release/v27.0.0-alpha.0.4.0?1797528577550",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "/blog/release/v26.15.1?1797520729512",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://eslint.org/blog/2026/12/eslint-docker-plugin-announcement/",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+      "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+      "seenAt": "2026-12-18T01:17:28.383Z"
     }
   ]
 }
