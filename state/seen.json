@@ -1,78 +1,6 @@
 {
   "entries": [
     {
-      "id": "/blog/release/v27.0.0-alpha.0.1.1?1794904867602",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "/blog/how-were-using-ai-to-make-nextjs-more-secure",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/standard-build-billing-new-teams",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/pull-request-only-preset-now-available-for-preview-builds",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://vercel.com/blog/eve-is-now-generally-available",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-sandbox-python-sdk-1-0-is-now-available",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-github-copilot-fusion-updates-more-availability-benchmarks-and-models",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-github-copilot-app-microsoft-ignite-releases",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-copilot-code-review-adaptive-effort-secret-detection-and-more",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-13-github-copilot-in-jetbrains-ignite-releases",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-monitor-github-copilot-activity-through-microsoft-agent-365",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-track-copilot-code-review-outcomes-in-repository-insights",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-16-github-copilot-evals-is-now-in-public-preview",
-      "seenAt": "2026-11-18T03:25:43.561Z"
-    },
-    {
       "id": "https://vercel.com/blog/introducing-vercel-board",
       "seenAt": "2026-11-19T02:59:22.493Z"
     },
@@ -823,6 +751,46 @@
     {
       "id": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
       "seenAt": "2026-12-18T01:17:28.383Z"
+    },
+    {
+      "id": "https://bun.com/blog/bun-v1.5",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "seenAt": "2026-12-19T01:03:59.770Z"
     }
   ]
 }
