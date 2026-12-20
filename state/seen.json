@@ -1,46 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://vercel.com/blog/introducing-vercel-board",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-board-is-now-available",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://vercel.com/blog/vercel-x",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-drives-now-reads-files-up-to-6x-faster",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/speed-insights-now-measures-soft-navigations",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-18-connect-supabase-clickup-buildkite-and-more-to-copilot",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-18-security-risk-assessments-run-automatically-on-github-team",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
-      "seenAt": "2026-11-19T02:59:22.493Z"
-    },
-    {
       "id": "https://bun.com/blog/bun-v1.4.5",
       "seenAt": "2026-11-20T02:52:53.703Z"
     },
@@ -791,6 +751,10 @@
     {
       "id": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
       "seenAt": "2026-12-19T01:03:59.770Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "seenAt": "2026-12-20T00:35:07.820Z"
     }
   ]
 }
