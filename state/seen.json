@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://medium.com/p/7d69d0d07a69",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/vercel-functions-now-support-request-bodies-up-to-20mib",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
-      "id": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/priority-projects-now-in-public-beta",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
-      "seenAt": "2026-11-21T03:01:29.543Z"
-    },
-    {
       "id": "https://vercel.com/blog/kazunari-hanao-joins-vercel-as-country-manager-japan",
       "seenAt": "2026-11-24T05:46:31.243Z"
     },
@@ -731,6 +699,46 @@
     {
       "id": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
       "seenAt": "2026-12-20T00:35:07.820Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "seenAt": "2026-12-22T03:07:51.931Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "seenAt": "2026-12-22T03:07:51.931Z"
     }
   ]
 }
