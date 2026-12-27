@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "id": "https://svelte.dev/blog/ten-years-of-svelte",
-      "seenAt": "2026-11-26T04:01:20.604Z"
-    },
-    {
-      "id": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
-      "seenAt": "2026-11-26T04:01:20.604Z"
-    },
-    {
-      "id": "https://vercel.com/changelog/workflows-speculative-execution",
-      "seenAt": "2026-11-26T04:01:20.604Z"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "seenAt": "2026-11-26T04:01:20.604Z"
-    },
-    {
       "id": "/blog/release/v27.0.0-alpha.0.2.0?1795689016201",
       "seenAt": "2026-11-27T03:58:54.031Z"
     },
@@ -731,6 +715,10 @@
     {
       "id": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
       "seenAt": "2026-12-25T02:15:55.657Z"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "seenAt": "2026-12-27T01:16:36.674Z"
     }
   ]
 }
