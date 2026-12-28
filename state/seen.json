@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "id": "/blog/release/v27.0.0-alpha.0.2.0?1795689016201",
-      "seenAt": "2026-11-27T03:58:54.031Z"
-    },
-    {
-      "id": "https://vite.dev/blog/announcing-vite8-4",
-      "seenAt": "2026-11-27T03:58:54.031Z"
-    },
-    {
       "id": "https://eslint.org/blog/2026/11/eslint-v10.16.0-released/",
       "seenAt": "2026-11-28T03:46:26.200Z"
     },
@@ -719,6 +711,10 @@
     {
       "id": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
       "seenAt": "2026-12-27T01:16:36.674Z"
+    },
+    {
+      "id": "https://tkdodo.eu/blog/2026-in-review",
+      "seenAt": "2026-12-28T01:58:14.468Z"
     }
   ]
 }
